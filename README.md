@@ -56,9 +56,9 @@ Edit the website source in the project repository, rebuild it and copy the gener
 
 This website supports an English fan translation of Banpresto’s 2006 Nintendo DS game, *Gintama: Gintoki vs. Hijikata!? Kabukichou Gintama Dai Soudatsusen!!* The game follows Gintoki and Hijikata through Kabukicho, drawing on Hideaki Sorachi’s manga and its anime adaptation. See the [game and anime background](https://github.com/zthegin/Gintama---Gintoki-vs-Hijikata-game-english-translation/blob/main/docs/ABOUT_THE_GAME.md).
 
-The builder applies the bundled English text, graphics and UI labels on your computer. See [current progress](https://github.com/zthegin/Gintama---Gintoki-vs-Hijikata-game-english-translation#current-progress) for entry and batch counts. Much of the game is still Japanese, and the full game still needs playtesting.
+The builder applies the bundled English text, graphics and UI labels on your computer. See [current progress](https://github.com/zthegin/Gintama---Gintoki-vs-Hijikata-game-english-translation#current-progress) for entry and batch counts. Some graphics, UI text and unsupported script records remain in Japanese. Full in-game playtesting is still underway.
 
-The editor includes English for 22,480 field records, all 4,064 supported cutscene records and 7,180 battle records. The battle total includes repeated lines. In-game proofreading is still underway.
+The editor includes English for all 22,480 indexed field records in 114 numbered batches, all 4,064 supported cutscene records and all 53,816 editable battle records. The full battle scripts contain 142,242 scanned records; 88,426 are outside the editable index. These are record counts, including repeated lines, rather than a percentage of the whole game. You can still use the editors to suggest corrections.
 
 ## Further docs
 
